@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - Coffee Ladyfu</title>
+    <link rel="stylesheet" href="S1.css"> 
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>
+                    <a href="index.html"> 
+                        <span class="logo-top">Coffee</span>
+                        Ladyfu
+                    </a>
+                </h1>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Trang Chủ</a></li> 
+                <li><a href="gioithieu.html">Giới Thiệu</a></li> 
+                <li><a href="thucdon.html">Thực Đơn</a></li>
+                <li><a href="hinhanh.html">Hình Ảnh</a></li>
+                <li><a href="lienhe.html" class="active">Liên Hệ</a></li>
+            </ul>
+
+            <form class="search-form">
+                <input type="text" placeholder="Tìm kiếm món...">
+                <button type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="11" cy="11" r="8"></circle>
+  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+</svg>
+</button>
+            </form>
+
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="contact-page" class="section-container">
+            <h2 class="section-title">✉️ Liên Hệ & Đặt Bàn</h2>
+            <p style="margin-bottom: 40px; font-style: italic;">Bạn có câu hỏi, phản hồi, hoặc muốn đặt bàn? Hãy liên hệ với chúng tôi!</p>
+
+            <div class="contact-layout">
+                
+                <div class="contact-info-details" style="text-align: left;">
+                    <h3>Thông Tin Chi Tiết</h3>
+                    <p>Chúng tôi luôn sẵn lòng phục vụ quý khách vào các khung giờ sau:</p>
+                    
+                    <ul class="contact-list">
+                        <li><strong>Giờ Mở Cửa:</strong> 7:30 sáng - 10:00 tối (Thứ Hai - Thứ Bảy)</li>
+                        <li><strong>Địa Chỉ:</strong> Đường TL824, Ấp Mới 1, Xã Mỹ Hạnh Nam, Đức Hòa, Long An</li>
+                        <li><strong>Điện Thoại:</strong> (+84) 355 919 625</li>
+                        <li><strong>Email:</strong> coffeeladyfu102@gmail.com</li>
+                        <li><strong>Social:</strong> <a href="#" style="color: var(--primary-color);">Facebook</a></li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 30px;">Vị Trí Của Chúng Tôi</h3>
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.0857999818817!2d105.79505741493264!3d21.02986429314992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135aba6a5a8f4b1%3A0xd3d3a39e8c4e4b47!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBRdeG7kWMgZ2lhIEjDoA!5e0!3m2!1svi!2s!4v1638844800000" 
+                        width="100%" 
+                        height="250" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <div class="contact-form-wrapper">
+					<h3 style="text-align: center;">Gửi Tin Nhắn Cho Ladyfu</h3>
+					<form id="contact-form">
+        
+					<div class="form-row-custom">
+						<input type="text" placeholder="Tên của bạn" required>
+						<input type="tel" placeholder="Số điện thoại (đặt bàn)" pattern="[0-9]{10}" title="Chỉ nhập số, 10 chữ số" required> 
+					</div>
+        
+					<input type="email" placeholder="Email (ví dụ: abc@gmail.com)" required>
+        
+					<textarea rows="5" placeholder="Nội dung/Yêu cầu đặt bàn"></textarea>
+        
+					<button type="submit" class="submit-button-style">Gửi Yêu Cầu</button> 
+					<p id="form-message" style="color: var(--primary-color); font-weight: bold; text-align: center;"></p>
+					</form>
+				</div>
+            </div>
+            
+        </section>
+
+    </main>
+    
+    <footer>
+        <div class="contact-info">
+            <p>Địa chỉ: Đường TL824, Ấp Mới 1, Xã Mỹ Hạnh Nam, Đức Hòa, Long An.</p>
+            <p>Điện thoại: (+84) 355 919 625</p>
+            <p>Email: coffeeladyfu102@gmail.com</p>
+        </div>
+        <p>&copy; 2025 Coffee Ladyfu. All rights reserved.</p>
+    </footer>
+
+    <script src="J1.js"></script>
+</body>
+</html>
